@@ -13,12 +13,13 @@
   },
   "works": [
     {
-      "id": "3f600e70-2570-4831-9ac7-5227338af721",
-      "title": "정말 기분 좋은 그림",
+      "id": "2649ea06-f1da-48ef-a016-e20928cc433e",
+      "title": "잘 적응하지 못하는 것일지도 몰라",
       "year": "2026",
-      "medium": "면천에 아크릴, 연필",
-      "size": "107×151cm",
-      "image": "uploads/fa78baa6-4d22-4aba-bdd6-92116450ac64.webp",
+      "category": "works",
+      "medium": "면천에 아크릴",
+      "size": "164×266cm",
+      "image": "uploads/a928875a-003b-48b2-b213-ca6a706c162b.webp",
       "alt": "",
       "description": ""
     },
@@ -33,12 +34,12 @@
       "description": "2"
     },
     {
-      "id": "9a0bba5c-2a9e-49d7-aa46-6f708ffb9eb4",
-      "title": "초록 삼지창",
+      "id": "3f600e70-2570-4831-9ac7-5227338af721",
+      "title": "정말 기분 좋은 그림",
       "year": "2026",
-      "medium": "면천에 아크릴",
-      "size": "55×100cm",
-      "image": "uploads/d4e0b2a2-4038-4573-8d04-60ad6475aca8.webp",
+      "medium": "면천에 아크릴, 연필",
+      "size": "107×151cm",
+      "image": "uploads/fa78baa6-4d22-4aba-bdd6-92116450ac64.webp",
       "alt": "",
       "description": ""
     },
@@ -63,12 +64,12 @@
       "description": ""
     },
     {
-      "id": "194dacf7-af53-4e69-b0b6-0dab1070bac2",
-      "title": "초록보단 연두",
+      "id": "9a0bba5c-2a9e-49d7-aa46-6f708ffb9eb4",
+      "title": "초록 삼지창",
       "year": "2026",
-      "medium": "면천에 아크릴,과슈, 연필",
+      "medium": "면천에 아크릴",
       "size": "55×100cm",
-      "image": "uploads/54a69a55-291f-4ac5-9cae-b1e2bb6af818.webp",
+      "image": "uploads/d4e0b2a2-4038-4573-8d04-60ad6475aca8.webp",
       "alt": "",
       "description": ""
     },
@@ -79,6 +80,16 @@
       "medium": "장지에 분채",
       "size": "60 × 60cm",
       "image": "uploads/e3538e5a-7384-4bd3-8046-c4bbca4056b2.webp",
+      "alt": "",
+      "description": ""
+    },
+    {
+      "id": "194dacf7-af53-4e69-b0b6-0dab1070bac2",
+      "title": "초록보단 연두",
+      "year": "2026",
+      "medium": "면천에 아크릴,과슈, 연필",
+      "size": "55×100cm",
+      "image": "uploads/54a69a55-291f-4ac5-9cae-b1e2bb6af818.webp",
       "alt": "",
       "description": ""
     },
@@ -109,16 +120,6 @@
       "medium": "반아사천에 아크릴, 분채/행잉설치",
       "size": "160×70cm",
       "image": "uploads/be2bce5c-aba0-4582-8172-89b146637ba8.webp",
-      "alt": "",
-      "description": ""
-    },
-    {
-      "id": "ff0e89aa-2411-421e-a4fa-92eb0c423a8f",
-      "title": "Between Line and Plane-White",
-      "year": "2026",
-      "medium": " 반아사천에 아크릴, 분채/행잉설치",
-      "size": "160×70cm",
-      "image": "uploads/cdc27305-e548-409b-a2a4-b2b33a0dac47.webp",
       "alt": "",
       "description": ""
     },
@@ -183,23 +184,22 @@
       "description": ""
     },
     {
+      "id": "ff0e89aa-2411-421e-a4fa-92eb0c423a8f",
+      "title": "Between Line and Plane-White",
+      "year": "2026",
+      "medium": " 반아사천에 아크릴, 분채/행잉설치",
+      "size": "160×70cm",
+      "image": "uploads/cdc27305-e548-409b-a2a4-b2b33a0dac47.webp",
+      "alt": "",
+      "description": ""
+    },
+    {
       "id": "712f4319-7e5e-4255-a2ba-c8e95e7f4c2c",
       "title": "선 긋는 방법",
       "year": "2026",
       "medium": "면천에 분채, 아크릴",
       "size": "86×70cm",
       "image": "uploads/b2fb1c09-518d-49b3-8d7f-c9a46ff241dd.webp",
-      "alt": "",
-      "description": ""
-    },
-    {
-      "id": "d7bd43fb-d824-44c1-a949-08d60f8b39bf",
-      "title": "1",
-      "year": "2024",
-      "category": "drawings",
-      "medium": "디지털 드로잉",
-      "size": "",
-      "image": "uploads/e184ff38-d270-4b2a-8603-720af935f5e4.webp",
       "alt": "",
       "description": ""
     }
@@ -249,7 +249,16 @@
       "year": "2024",
       "location": "여호시",
       "description": "여호와 야호",
-      "image": "uploads/eca52995-8776-428e-b3a1-8e581ba2abf4.webp"
+      "image": "uploads/eca52995-8776-428e-b3a1-8e581ba2abf4.webp",
+      "coverPhotoId": "legacy-cover",
+      "photos": [
+        {
+          "id": "legacy-cover",
+          "image": "uploads/eca52995-8776-428e-b3a1-8e581ba2abf4.webp",
+          "alt": "",
+          "workId": ""
+        }
+      ]
     }
   ],
   "news": []
