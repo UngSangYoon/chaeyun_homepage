@@ -230,55 +230,108 @@
   "exhibitions": [
     {
       "id": "f2441316-ee27-4c1e-9b03-1cdad28447bb",
-      "type": "solo",
-      "title": "《시골버스》",
+      "type": "group",
+      "title": "《붉은 머리 소녀는 어떻게 사라지는가》(3인전)》",
       "year": "2026",
-      "location": "덜컹시",
-      "description": "시골아줌마, 옆집아저씨",
-      "image": "uploads/08cd50bc-45a7-486a-b722-d365ca5256c3.webp",
-      "coverPhotoId": "test-cover",
+      "location": " 안팎 스페이스, 서울(서대문구 북아현로 96-1 2층)",
+      "description": "기획 및 서문 | 심선용(@nyong041_2)\n참여 작가 | 곽예나(@kkwakyyenaa), 이지원(@sanxgrx), 이채윤(@_chaeyun_lee_)\n디자인 | 이채윤\n주최, 협력 | 안팎스페이스(@annpaak_space)\n \n붉은 머리 소녀를 따라간다. 선과 색채가 붉게 물들어 간다. 겹겹이 쌓인 물감. 흐려지는 소녀의 이미지. 모습은 드러나는 듯 보이지만, 결국 드러난 소녀의 형상이 향하는 것은 우리가 바라는 것이 아닐지도 모른다. 닿지 않는 소녀를 쫓아가는 과정에서 이미지는 다른 의미로 번져간다. 형상은 고정된 시간을 갖지 못한 채 의미 사이를 떠돌고, 표상은 더 이상 의미를 보존하기보다 이미지가 완결되지 않은 상태로 머무르도록 지연시키는 장치로 기능한다.\n전시에 반복적으로 등장하는 붉은 선과 색은 특정한 인물이나 서사를 지시하지 않는다. 이는 하나의 임시적 표식이자 계속해서 되어가는 상태에 가깝다. 화면 속에서 소녀는 잠시 포착되지만, 곧 붉은 색의 흔적으로 환원되며 시선의 중심에서 이탈한다. 이미지는 완성되기 직전에 멈추거나, 다른 흔적에 의해 가려지며 중첩되고 흐려진다.\n본 전시는 회화가 무엇을 그렸는가보다, 어디까지 도달하지 않기로 선택했는가에 주목한다. 소녀가 사라지는 틈을 따라가며 지연되는 의미를 붙잡기보다 그 안을 비집고 들어간다. 끝끝내 소녀는 붙잡히지 않는다.",
+      "image": "uploads/2e0da4a5-0199-4fa0-b887-83222b644951.webp",
+      "period": "2026.04.16. — 05.03.",
+      "coverPhotoId": "545915e0-dec0-4d6b-bcb3-6d76ad334406",
       "photos": [
         {
-          "id": "test-cover",
-          "image": "uploads/08cd50bc-45a7-486a-b722-d365ca5256c3.webp",
-          "alt": "《시골버스》 테스트 대표 이미지",
-          "workId": ""
-        }
-      ]
-    },
-    {
-      "id": "8a8b817f-1e74-483f-9e68-9723b32db587",
-      "type": "solo",
-      "title": "《리센느》",
-      "year": "2024",
-      "location": "거제시",
-      "description": "거제 야호~",
-      "image": "uploads/6eb3ecf1-5df5-4490-844c-51cf644a9fa0.webp",
-      "coverPhotoId": "test-cover",
-      "photos": [
-        {
-          "id": "test-cover",
-          "image": "uploads/6eb3ecf1-5df5-4490-844c-51cf644a9fa0.webp",
-          "alt": "《리센느》 테스트 대표 이미지",
-          "workId": ""
-        }
-      ]
-    },
-    {
-      "id": "8efb7626-9e4b-4cb4-b2c6-71a6ce0bcfe6",
-      "type": "solo",
-      "title": "《야호》",
-      "year": "2024",
-      "location": "여호시",
-      "description": "여호와 야호",
-      "image": "uploads/eca52995-8776-428e-b3a1-8e581ba2abf4.webp",
-      "coverPhotoId": "legacy-cover",
-      "photos": [
-        {
-          "id": "legacy-cover",
-          "image": "uploads/eca52995-8776-428e-b3a1-8e581ba2abf4.webp",
+          "id": "545915e0-dec0-4d6b-bcb3-6d76ad334406",
+          "image": "uploads/2e0da4a5-0199-4fa0-b887-83222b644951.webp",
           "alt": "",
           "workId": ""
+        },
+        {
+          "id": "805bf155-a011-4cb8-a009-062ffa32d85f",
+          "image": "uploads/7067636a-75af-4a30-95e5-6b75875148ba.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "4bd1b309-6203-40a9-b6de-6cda47c1b4e1",
+          "image": "uploads/4eab4b70-9eea-426a-9faf-e3424487da97.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "34ba88de-ebbf-43e2-87b9-8bb6a1ed2119",
+          "image": "uploads/7e013f85-1bee-47fe-a081-5aae81081357.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "39692e39-69d9-47fe-81fb-05fc909de1d8",
+          "image": "uploads/a679e5c2-e33c-4da6-acb3-31f64e7f22a1.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "42d7bfe3-6824-4bd5-a49f-17cc223681a8",
+          "image": "uploads/78f9a667-1450-473b-888f-c3c0f1b6e0b4.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "c2bb10f9-b612-4653-b316-9050de11b97b",
+          "image": "uploads/fe2a7eb3-5d8a-4bcd-8532-599ad866c5c2.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "95534f73-a81d-4b85-b627-c75c35e6411f",
+          "image": "uploads/77e25fd2-c453-4c94-88a1-44f716e4ffd8.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "696e4d4d-b8d3-4352-b84f-53372cac4924",
+          "image": "uploads/15dda353-6304-44d9-876a-c0f75a99fe28.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "89e44a90-7fc6-4cd0-a635-1a6e18f7bce3",
+          "image": "uploads/0de896a8-f666-48df-a333-f923b8d07490.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "11a644f6-60fa-466e-bded-c186deb1f7a2",
+          "image": "uploads/1ebf556c-b811-408c-a7a2-18b434a491d9.webp",
+          "alt": "",
+          "workId": ""
+        },
+        {
+          "id": "0f696665-ee0e-4d16-9721-6d7886d46994",
+          "image": "uploads/cdc27305-e548-409b-a2a4-b2b33a0dac47.webp",
+          "alt": "",
+          "workId": "ff0e89aa-2411-421e-a4fa-92eb0c423a8f",
+          "useWorkImage": true
+        },
+        {
+          "id": "d5c43e79-f728-42f9-bb8b-719c66230a14",
+          "image": "uploads/be2bce5c-aba0-4582-8172-89b146637ba8.webp",
+          "alt": "",
+          "workId": "f953368c-4fc8-480b-b6b9-f554c685933f",
+          "useWorkImage": true
+        },
+        {
+          "id": "3ebef678-f56c-4ca4-8b9d-89ce64f50a35",
+          "image": "uploads/8cb449b5-4fe9-4b40-ba14-4e43e1e65c1b.webp",
+          "alt": "",
+          "workId": "2b6853f3-1ba2-423b-add6-87d4b2223922",
+          "useWorkImage": true
+        },
+        {
+          "id": "8fb31437-3ff0-4a97-b463-488d5feb2403",
+          "image": "uploads/e3538e5a-7384-4bd3-8046-c4bbca4056b2.webp",
+          "alt": "",
+          "workId": "cf704bd8-ef1f-4bb4-926c-1f6bc02a33ef",
+          "useWorkImage": true
         }
       ]
     }
